@@ -205,12 +205,13 @@ END
 | ----------------------- | ------------------------ |
 |                         |                          |
 
-#### Manual Calculations
 
-(Add your calculation here)
+
+
 
 ---
 ## OUTPUT FROM MASM SOFTWARE
+<img width="796" height="472" alt="Screenshot 2026-10-16 090716" src="https://github.com/user-attachments/assets/c509f5a8-959a-4124-9de1-5ce0f56050ad" />
 
 
 
